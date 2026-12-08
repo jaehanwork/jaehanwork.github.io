@@ -1,5 +1,13 @@
 # Publications ordered as in CV
 
+- title: "Graphs Don't Stay Secret: Practical Subgraph Reconstruction Attacks on Defended Graph RAG"
+  year: 2027
+  authors: "Minkyoo Song, <strong>Jaehan Kim</strong>, Myungchul Kang, Hanna Kim, Seungwon Shin, Sooel Son"
+  venue: "Network and Distributed System Security Symposium (NDSS)"
+  link: "https://arxiv.org/abs/2602.06495"
+  type: conference
+  order: 21
+
 - title: "Measuring Hallucination in Large Language Models for Cyber Threat Intelligence: An Exploratory Study"
   year: 2026
   authors: "Seungho Song, Donggyu Lee, <strong>Jaehan Kim</strong>, Jiyoung Choi, Jinwoo Kim"
