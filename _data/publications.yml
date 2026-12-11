@@ -8,13 +8,13 @@
   type: conference
   order: 21
 
-- title: "Measuring Hallucination in Large Language Models for Cyber Threat Intelligence: An Exploratory Study"
-  year: 2026
-  authors: "Seungho Song, Donggyu Lee, <strong>Jaehan Kim</strong>, Jiyoung Choi, Jinwoo Kim"
-  venue: "Computers and Electrical Engineering"
-  link: "https://arxiv.org/pdf/2611.25590"
-  type: journal
-  order: 20
+# - title: "Measuring Hallucination in Large Language Models for Cyber Threat Intelligence: An Exploratory Study"
+#   year: 2026
+#   authors: "Seungho Song, Donggyu Lee, <strong>Jaehan Kim</strong>, Jiyoung Choi, Jinwoo Kim"
+#   venue: "Computers and Electrical Engineering"
+#   link: "https://arxiv.org/pdf/2611.25590"
+#   type: journal
+#   order: 20
 
 - title: "SafeMoE: Safe Fine-Tuning for MoE LLMs by Aligning Harmful Input Routing"
   year: 2026
